@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ludo Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameSetup">
+        <h1>LUDO GAME</h1>
+        <p class="subtitle">Choose Game Mode</p>
+        <div class="mode-buttons">
+            <button id="mode1" class="mode-btn">1 vs Computer</button>
+            <button id="mode2" class="mode-btn">2 Players</button>
+            <button id="mode4" class="mode-btn">4 Players</button>
+        </div>
+    </div>
+
+    <div id="gameArea" style="display:none;">
+        <div class="game-header">
+            <div id="turnIndicator" class="turn-indicator">Turn: Red</div>
+            <button id="resetBtn" class="reset-btn">New Game</button>
+        </div>
+        
+        <div class="game-container">
+            <div id="board"></div>
+            <div id="controls">
+                <div id="diceContainer">
+                    <div id="dice" class="dice">🎲</div>
+                </div>
+                <button id="rollBtn" class="roll-btn">Roll Dice</button>
+                <div id="gameMessage" class="game-message"></div>
+                <div id="playerStatus" class="player-status"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
